@@ -1,0 +1,30 @@
+//reusable nested commment component - similar to linkedin or reddit
+// comemnt - text box & its reply button
+// comment -> comment -> comment
+
+// each comment has further replies -that means comment will have reply button in its
+// arbitary depth of nesting
+
+// Functional must have->
+// comment - hierarchical tree
+//new comment should add on top
+//// comment should have reply button (means its text box also)
+//deleting comment
+
+//My approach ->
+{
+  /* 
+
+->lets take a mock data - array of objects 
+-> store that in state variable
+-> create a text box and a submit button for new comment -> show on top level 
+--> comment are arbitary depth -> tree like structure -> so use recursion here
+->-> render the mock comments and when clicking on reply button it opens text box and and button for repling
+->-> Add Delete button for each comments
+
+--> comment arbitary depth , tree like structure - so instead of using map we use recursion
+(so if that comment has a reply it will render and if no then stop (recursion))
+-->Delete -> traverse the tree-> find target of that comment and delete from parents replies array, use recursion
+
+*/
+}
